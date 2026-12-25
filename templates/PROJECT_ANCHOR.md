@@ -52,6 +52,7 @@ If required current state cannot be established, mark it `UNVERIFIED` / `UNKNOWN
 - Source summary != primary source.
 - Preserve UNKNOWN when evidence is insufficient.
 - Write only material durable delta.
+- Before real money, other people's private data, or a launch to real users: stop, tell the owner in plain words what was tested and what was not, and wait for their yes.
 
 ## Update trigger
 Update this Anchor only if mission, authority, recovery path, durable-state location, or stable control rules materially change.
